@@ -1,0 +1,394 @@
+{
+  "users": [
+    {
+      "id": "usr-admin",
+      "username": "admin",
+      "password": "123",
+      "role": "admin"
+    },
+    {
+      "id": "usr-monitor",
+      "username": "monitor",
+      "password": "123",
+      "role": "monitor"
+    },
+    {
+      "id": "usr-driver-1",
+      "username": "chofer1",
+      "password": "123",
+      "role": "conductor",
+      "linkedId": "bus-1"
+    },
+    {
+      "id": "usr-std-1",
+      "username": "estudiante1",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-1"
+    },
+    {
+      "id": "usr-std-auto-1784508815258-0-1",
+      "username": "anasán10",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784508815258-0-1"
+    },
+    {
+      "id": "usr-std-auto-1784508815258-0-2",
+      "username": "lauraram48",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784508815258-0-2"
+    },
+    {
+      "id": "usr-std-auto-1784508815258-1-1",
+      "username": "anator6",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784508815258-1-1"
+    },
+    {
+      "id": "usr-std-auto-1784508815258-1-2",
+      "username": "pedrodía52",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784508815258-1-2"
+    },
+    {
+      "id": "usr-std-auto-1784508918625-0",
+      "username": "luisdía56",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784508918625-0"
+    },
+    {
+      "id": "usr-std-auto-1784508918625-1",
+      "username": "anapér93",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784508918625-1"
+    },
+    {
+      "id": "usr-std-auto-1784508959844-0",
+      "username": "carlosdía9",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784508959844-0"
+    },
+    {
+      "id": "usr-std-auto-1784508959844-1",
+      "username": "luistor32",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784508959844-1"
+    },
+    {
+      "id": "usr-std-auto-1784508979912-0",
+      "username": "anarod81",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784508979912-0"
+    },
+    {
+      "id": "usr-std-auto-1784508979912-1",
+      "username": "pedropér22",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784508979912-1"
+    },
+    {
+      "id": "usr-std-auto-1784509032752-0",
+      "username": "sofíarod97",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784509032752-0"
+    },
+    {
+      "id": "usr-std-auto-1784509032752-1",
+      "username": "lauramar38",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784509032752-1"
+    },
+    {
+      "id": "usr-std-auto-1784509072070-0",
+      "username": "carlospér44",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784509072070-0"
+    },
+    {
+      "id": "usr-std-auto-1784509072070-1",
+      "username": "lauramar68",
+      "password": "123",
+      "role": "estudiante",
+      "linkedId": "std-auto-1784509072070-1"
+    },
+    {
+      "id": "usr-drv-1784509136216",
+      "username": "chofer-A55AA3F",
+      "password": "123",
+      "role": "conductor",
+      "linkedId": "bus-1784509136216"
+    }
+  ],
+  "buses": [
+    {
+      "id": "bus-1",
+      "plate": "A89BY1G",
+      "color": "Blanco",
+      "driverId": "usr-driver-1",
+      "driverName": "Pedro Luis",
+      "photoUrl": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=300&q=80",
+      "location": [
+        9.68594,
+        -68.570055
+      ],
+      "capacity": 40,
+      "routeId": "route-1",
+      "active": true,
+      "isRouteStarted": true,
+      "routeProgressIdx": 16,
+      "assignedStops": [
+        "stop-1",
+        "stop-2",
+        "stop-1784509032751"
+      ]
+    },
+    {
+      "id": "bus-1784509136216",
+      "plate": "A55AA3F",
+      "color": "Azul",
+      "driverName": "Jesus Reyes",
+      "driverId": "usr-drv-1784509136216",
+      "capacity": 40,
+      "photoUrl": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=300&q=80",
+      "location": [
+        9.68594,
+        -68.570055
+      ],
+      "active": true,
+      "routeId": "route-1",
+      "isRouteStarted": false,
+      "assignedStops": [
+        "stop-1784508918625",
+        "stop-1784508979912",
+        "stop-1784508959844"
+      ],
+      "routeProgressIdx": 16
+    }
+  ],
+  "students": [
+    {
+      "id": "std-1",
+      "name": "Ana",
+      "surname": "Pérez",
+      "status": "waiting",
+      "stopId": "stop-1"
+    },
+    {
+      "id": "std-2",
+      "name": "Luis",
+      "surname": "Gómez",
+      "status": "waiting",
+      "stopId": "stop-1"
+    },
+    {
+      "id": "std-3",
+      "name": "María",
+      "surname": "Rojas",
+      "status": "waiting",
+      "stopId": "stop-2"
+    },
+    {
+      "id": "std-auto-1784508815258-0-1",
+      "name": "Ana",
+      "surname": "Sánchez",
+      "status": "waiting",
+      "stopId": "stop-1"
+    },
+    {
+      "id": "std-auto-1784508815258-0-2",
+      "name": "Laura",
+      "surname": "Ramírez",
+      "status": "waiting",
+      "stopId": "stop-1"
+    },
+    {
+      "id": "std-auto-1784508815258-1-1",
+      "name": "Ana",
+      "surname": "Torres",
+      "status": "waiting",
+      "stopId": "stop-2"
+    },
+    {
+      "id": "std-auto-1784508815258-1-2",
+      "name": "Pedro",
+      "surname": "Díaz",
+      "status": "waiting",
+      "stopId": "stop-2"
+    },
+    {
+      "id": "std-auto-1784508918625-0",
+      "name": "Luis",
+      "surname": "Díaz",
+      "status": "waiting",
+      "stopId": "stop-1784508918625"
+    },
+    {
+      "id": "std-auto-1784508918625-1",
+      "name": "Ana",
+      "surname": "Pérez",
+      "status": "waiting",
+      "stopId": "stop-1784508918625"
+    },
+    {
+      "id": "std-auto-1784508959844-0",
+      "name": "Carlos",
+      "surname": "Díaz",
+      "status": "waiting",
+      "stopId": "stop-1784508959844"
+    },
+    {
+      "id": "std-auto-1784508959844-1",
+      "name": "Luis",
+      "surname": "Torres",
+      "status": "waiting",
+      "stopId": "stop-1784508959844"
+    },
+    {
+      "id": "std-auto-1784508979912-0",
+      "name": "Ana",
+      "surname": "Rodríguez",
+      "status": "waiting",
+      "stopId": "stop-1784508979912"
+    },
+    {
+      "id": "std-auto-1784508979912-1",
+      "name": "Pedro",
+      "surname": "Pérez",
+      "status": "waiting",
+      "stopId": "stop-1784508979912"
+    },
+    {
+      "id": "std-auto-1784509032752-0",
+      "name": "Sofía",
+      "surname": "Rodríguez",
+      "status": "waiting",
+      "stopId": "stop-1784509032751"
+    },
+    {
+      "id": "std-auto-1784509032752-1",
+      "name": "Laura",
+      "surname": "Martínez",
+      "status": "waiting",
+      "stopId": "stop-1784509032751"
+    },
+    {
+      "id": "std-auto-1784509072070-0",
+      "name": "Carlos",
+      "surname": "Pérez",
+      "status": "waiting",
+      "stopId": "stop-1784509072070"
+    },
+    {
+      "id": "std-auto-1784509072070-1",
+      "name": "Laura",
+      "surname": "Martínez",
+      "status": "waiting",
+      "stopId": "stop-1784509072070"
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-1",
+      "name": "Ruta San Carlos Centro - UNELLEZ",
+      "path": [
+        [
+          9.66,
+          -68.58
+        ],
+        [
+          9.655,
+          -68.581
+        ],
+        [
+          9.65,
+          -68.5833
+        ]
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "id": "stop-1",
+      "name": "Hospital",
+      "location": [
+        9.671809268614686,
+        -68.58878376764999
+      ],
+      "routeId": "route-1",
+      "type": "parada"
+    },
+    {
+      "id": "stop-2",
+      "name": "El Impacto",
+      "location": [
+        9.661946687820185,
+        -68.59806414124844
+      ],
+      "routeId": "route-1",
+      "type": "parada"
+    },
+    {
+      "id": "stop-unellez",
+      "name": "UNELLEZ San Carlos",
+      "location": [
+        9.693622259737674,
+        -68.56354416823388
+      ],
+      "routeId": "route-1",
+      "type": "nucleo"
+    },
+    {
+      "id": "stop-1784508918625",
+      "name": "Plaza Miranda",
+      "location": [
+        9.666388851154448,
+        -68.57844649634865
+      ],
+      "routeId": "route-1",
+      "type": "parada"
+    },
+    {
+      "id": "stop-1784508959844",
+      "name": "Cementerio",
+      "location": [
+        9.653257858388224,
+        -68.58751648862852
+      ],
+      "routeId": "route-1",
+      "type": "parada"
+    },
+    {
+      "id": "stop-1784508979912",
+      "name": "Terminal",
+      "location": [
+        9.656727070979581,
+        -68.58348334061505
+      ],
+      "routeId": "route-1",
+      "type": "parada"
+    },
+    {
+      "id": "stop-1784509032751",
+      "name": "Las Magnolias",
+      "location": [
+        9.677697527727872,
+        -68.57903646905811
+      ],
+      "routeId": "route-1",
+      "type": "parada"
+    }
+  ]
+}
